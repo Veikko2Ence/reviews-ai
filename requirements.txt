@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+numpy
+jupyter
+matplotlib
+fastapi
+uvicorn
+python-multipart
