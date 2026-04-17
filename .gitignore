@@ -15,7 +15,9 @@ venv/
 
 # Data
 data/raw/*
-data/processed/*
+data/processed/real_reviews_balanced.csv
+data/processed/reviews_sample_cleaned.csv
+data/processed/reviews_with_reasons.csv
 
 # Artifacts (models)
 artifacts/*.pkl
